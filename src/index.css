@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@keyframes logo-zoom {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.18);
+    }
+}
+
+.logo-zoom {
+    animation: logo-zoom 2.5s ease-in-out infinite;
+}
